@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="SponsorJump">
+<defs>
+  <linearGradient id="solar" x2=".34" y2="1">
+    <stop stop-color="#ffe19b"/><stop offset=".47" stop-color="#ff9a65"/><stop offset="1" stop-color="#ff597c"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="128" height="128" rx="33" fill="url(#solar)"/>
+<path fill="#842656" d="M49 86Q74 52 91 51Q77 90 36 110Q52 91 49 86Z"/>
+<path fill="#211329" fill-rule="evenodd" d="M10 23C42 24 62 35 77 49C90 41 99 43 106 49L119 51L102 59C88 81 66 88 45 88L9 101L31 80L13 76L41 69C29 65 22 57 17 48L38 51C24 45 16 35 10 23Z M49 46L52 73L76 58Z"/>
+<circle cx="96" cy="51.8" r="2.6" fill="#ffddac"/>
+</svg>

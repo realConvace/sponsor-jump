@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SponsorJump — Skip creator sponsorships on YouTube</title>
+<meta name="description" content="Watch prerecorded YouTube videos with fewer sponsor breaks. SponsorJump runs locally in desktop Chrome and lets you review or undo each skip.">
+<meta property="og:title" content="SponsorJump — Sponsor timestamps for YouTube">
+<meta property="og:description" content="On-device sponsor skipping for desktop YouTube.">
+<meta property="og:image" content="https://realconvace.github.io/sponsor-jump/social.png">
+<meta name="theme-color" content="#171320">
+<link rel="icon" href="jump.svg"><link rel="stylesheet" href="site.css">
+<script defer src="tour.js"></script>
+</head>
+<body>
+<div class="sky">
+<header class="wrap"><a class="brand" href="index.html"><img src="jump.svg" alt="">SponsorJump</a>
+<nav aria-label="Main"><a href="#tour">Tour</a><a href="support.html">Help</a><a href="privacy.html">Privacy</a></nav></header>
+<main class="hero wrap">
+ <div>
+  <span class="eyebrow">For desktop Chrome</span>
+  <h1>Skip sponsor reads<br>on YouTube.</h1>
+  <p>See where each promotion starts and ends. Jump past it, get a prompt, or click its timestamp to watch it.</p>
+  <div class="actions"><a class="cta" href="#tour">See the controls <span aria-hidden="true">↓</span></a><a class="secondary" href="support.html">How it works</a></div>
+ </div>
+ <figure><img class="capture" src="home.png" alt="SponsorJump showing three detected promotions with their start and end times" width="376" height="454"><figcaption>Example playback</figcaption></figure>
+</main>
+</div>
+<section id="tour" class="wrap">
+ <div>
+  <span class="eyebrow">Product tour</span>
+  <h2>Playback controls</h2>
+  <div class="options" aria-label="Explore the controls">
+   <button data-screen="video" aria-pressed="true"><b>Review the timeline</b><span>The popup lists start and end times. Select any range to watch that promotion from the start.</span></button>
+   <button data-screen="undo" aria-pressed="false"><b>Take back a skip</b><span>The confirmation fades after 2.5 seconds. Open the popup to undo for up to 12 seconds.</span></button>
+   <button data-screen="edit" aria-pressed="false"><b>Fix a match</b><span>Use the pencil to adjust the timing or tell SponsorJump it got a promotion wrong.</span></button>
+   <button data-screen="settings" aria-pressed="false"><b>Choose when to ask</b><span>Select Ask first for every promotion, or turn off Skip uncertain matches in Settings for occasional prompts.</span></button>
+  </div>
+ </div>
+ <figure class="stage"><img class="capture" id="screen" src="video.png" alt="Detected promotions and review controls"><figcaption id="caption" aria-live="polite">Example video timeline</figcaption></figure>
+</section>
+<section class="wrap split"><div><span class="eyebrow">On your device</span><h2>Local detection</h2></div>
+<div><p>SponsorJump checks captions, timing and available playback cues in Chrome. Your viewing activity stays in your browser. No SponsorJump account needed.</p><a href="privacy.html">Read the privacy policy →</a></div></section>
+<footer class="wrap"><a class="brand" href="index.html"><img src="jump.svg" alt="">SponsorJump</a><nav><a href="support.html">Help</a><a href="privacy.html">Privacy</a><a href="credits.html">Credits</a></nav><small>Independent project for prerecorded English videos on desktop YouTube. Detection can miss or misidentify segments. SponsorJump does not skip ads served by YouTube. No affiliation with Google or YouTube.</small></footer>
+</body></html>
